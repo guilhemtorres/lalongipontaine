@@ -1,0 +1,167 @@
+.main__inscription{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.inscription__image{
+width: 100vw;
+height: 100vh;
+object-fit: cover;
+filter: blur(3px);
+}
+
+.inscription{
+&__h1{
+position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #e60069;
+  font-size: clamp(2rem, 5vw,7rem);
+  font-weight: bold;
+  font-family: 'Candal', sans-serif;
+  text-shadow: 2px 2px 5px #000;
+  z-index: 2;
+  white-space: nowrap;
+}
+ 
+&__h2{
+    font-family: 'Poetsen One', sans-serif;
+    font-size: clamp(1.7em, 3vw, 5em);
+    text-align: center;
+    margin: 20px auto;
+}
+&__adresse{
+    font-family: 'Carlito', sans-serif;
+    font-size: clamp(16px, 2vw, 1.5em);
+    text-align: center;
+    margin: 20px auto;
+    width: 95%;
+
+}
+&__liste{
+    font-family: 'Carlito', sans-serif;
+    font-size: clamp(16px, 2vw, 1.2em);
+    margin: 0 auto;
+    width: 85%;
+}
+&__liste li{
+    list-style-type: circle;
+    padding: 5px 0;
+}
+&__ps{
+    font-family: 'Carlito', sans-serif;
+    font-size: clamp(16px, 2vw, 1.2em);
+    margin: 10px auto;
+    width: 85%;
+}
+&__rouge{
+    font-family: 'Carlito', sans-serif;
+    font-weight: bold;
+    font-size: clamp(16px, 2vw, 1.7em);
+    color: red;
+    margin: 20px auto;
+    border: red solid 3px;
+    width: 90%;
+    padding: 5px;
+    text-align: center;
+     animation: flashBorder 1.5s infinite;
+}
+
+@keyframes flashBorder {
+  0% {
+    border-color: red;
+    box-shadow: 0 0 0px red;
+  }
+  50% {
+    border-color: darkred;
+    box-shadow: 0 0 10px 5px red;
+  }
+  100% {
+    border-color: red;
+    box-shadow: 0 0 0px red;
+  }
+}
+&__trait{
+    border-top: black solid 1px;
+    width: 30%;
+    margin: 30px auto;
+}
+&__h3{
+    font-family: 'Poetsen One', sans-serif;
+    font-size: clamp(1.5em, 2vw, 3em);
+    text-align: center;
+    margin: 20px auto;
+}
+&__avantages{
+    font-family: 'Carlito', sans-serif;
+    list-style: none;
+
+}
+&__avantages li{
+    display: flex;
+    align-items: center;
+    padding: 5px 0;
+}
+&__avantages li svg{
+    margin-right: 5px;
+    flex-shrink: 0;
+    
+}
+&__formulaire{
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    font-family: 'Carlito', sans-serif;
+}
+&__mail{
+    font-size: clamp(16px, 2vw, 1.2em);
+}
+&__formulairepdf{
+    margin: 10px 0;
+    color: #185ABD;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    transition: all 0.3s ease-in-out;
+}
+&__formulairepdf:hover{
+    color: #e60069;
+}
+&__mineur{
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+}
+
+@media screen and (min-width: 720px) {
+    .inscription{
+        &__liste {
+            width: 95%;
+        }
+        &__ps {
+            width: 100%;
+        }
+       &__avantages{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        &__avantages li {
+            width: 50%;
+            margin: 5px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center; 
+        }
+        &__formulaire {
+            width: 50%;
+        }
+        &__trait{
+            margin: 3
+            em auto;
+        }
+    }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "integration",
+  "version": "1.0.0",
+  "main": "script.js",
+  "scripts": {
+  "sass": "sass --watch scss/style.scss style.css"
+}
+,
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+ 
+
+}
