@@ -1,4 +1,3 @@
-
   const slides = document.querySelector('.slides');
   const points = document.querySelectorAll('.point');
   let index = 0;
