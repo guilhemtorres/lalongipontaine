@@ -66,9 +66,6 @@ body.no-scroll {
 
 .header_menu_hamburger {
   display: none;
-  position: absolute;
-  top: 30px;
-  right: 30px;
 }
 
 .header .header_nav_list-item a {
@@ -97,7 +94,9 @@ body.no-scroll {
 @media screen and (max-width: 730px) {
   .header_menu_hamburger {
     display: block;
+    position: absolute;
     top: 40px;
+    right: 30px;
     width: 50px;
     height: auto;
   }
@@ -406,7 +405,6 @@ body.no-scroll {
 }
 
 .tableau__table {
-  margin: 0 auto;
   width: 100%;
 }
 
@@ -422,7 +420,7 @@ body.no-scroll {
 
 .tableau__h2 {
   font-family: "Candal", sans-serif;
-  font-size: 2em;
+  font-size: 1.5em;
   color: black;
 }
 
@@ -430,11 +428,15 @@ body.no-scroll {
   text-align: center;
   margin-left: 20px;
   color: black;
-  font-family: "CArlito", sans-serif;
+  font-family: "Carlito", sans-serif;
   font-size: 1.4em;
   padding: 8px 0;
 }
-
+@media screen and (min-width: 720px) {
+  .tableau__h2 {
+    font-size: 2em;
+  }
+}
 /* PARCOURS */
 .parcours {
   margin: 5em auto;
@@ -501,16 +503,31 @@ body.no-scroll {
 }
 
 /* MAPS */
-.iframe {
+
+.map__h3{
+  font-family: "poetsen one", sans-serif;
+  font-size: 2.5em;
+  color: #e60069;
+  text-align: center;
+  padding-bottom: 50px;
+}
+.map__iframe {
   display: flex;
   justify-content: center;
 }
 
-.iframe iframe {
+.map__iframe iframe {
   max-width: 90%;
   width: 1000px;
   height: 500px;
 }
+.map__adresse{
+  font-family: "Carlito", sans-serif;
+  font-size: 20px;
+  text-align: center;
+  margin-top: 20px;
+}
+
 
 /* INSCRIPTION */
 .inscription__bouton {
@@ -642,6 +659,7 @@ body.no-scroll {
 .inscription__avantages {
   font-family: "Carlito", sans-serif;
   list-style: none;
+  margin: 0 20px;
 }
 
 .inscription__avantages li {
